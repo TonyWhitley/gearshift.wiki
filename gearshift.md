@@ -1,5 +1,4 @@
-# gearshift
-Clutch/gearbox simulation for rFactor 2 in particular.
+Clutch/gearbox simulation for rFactor 2.
 
 Inspired by the "Grinding Tranny Mod" (http://www.richardjackett.com/grindingtranny) written for rFactor 1 this program monitors a shifter and clutch and if the clutch is not pressed when changing gear it sounds a graunching noise and repeatedly sends a **Neutral** key press to prevent the gear being selected .
 
