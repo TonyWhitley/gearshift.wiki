@@ -9,7 +9,7 @@ The `[miscellaneous]` section of gearshift.ini has these controls<br><br>
   `'ignition button' : 'DIK_APOSTROPHE', # the key code sent if the engine is damaged`<br>
   `'wav file'        : 'Grind_default.wav',`<br>
 <br>
-These are for debugging the program, fiddle with these and you're on your own!
+These are for debugging the program, fiddle with these and you're on your own!<br>
   `'debug'           : '0',`<br>
   `'mock input'      : '0',`<br>
   `'test mode'       : '0'`<br>
