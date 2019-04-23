@@ -12,3 +12,5 @@ Inspired by the "Grinding Tranny Mod" (http://www.richardjackett.com/grindingtra
 4. In rF2 set the **Neutral** control to **Numpad 0** - now if you try to select a gear without the clutch pressed **gearshift** will send Numpad 0 repeatedly to stop rFactor selecting the gear, it will also make the sound of the gears grinding :scream:
 
 5. You can tweak some program settings by editing gearshift.ini  See [[gearshift.ini]] for details.
+
+![](../../../tree/master/Documentation/Gearshift.JPG)
