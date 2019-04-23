@@ -13,4 +13,4 @@ Inspired by the "Grinding Tranny Mod" (http://www.richardjackett.com/grindingtra
 
 5. You can tweak some program settings by editing gearshift.ini  See [[gearshift.ini]] for details.
 
-![](../tree/master/Documentation/Gearshift.JPG)
+![](https://github.com/TonyWhitley/gearshift/raw/master/Documentation/Gearshift.JPG)
