@@ -14,7 +14,7 @@ Inspired by the "Grinding Tranny Mod" (http://www.richardjackett.com/grindingtra
 5. You can tweak some program settings by editing gearshift.ini  See [[gearshift.ini]] for details.
 
 ## Running
-Here it is in action. If you don't see the three `rFactor 2 status` ticks then something is wrong.
+Here it is in action. If you don't see the top three `rFactor 2 status` ticks then something is wrong.
 
 ![](https://github.com/TonyWhitley/gearshift/raw/master/Documentation/Gearshift.JPG)
 
